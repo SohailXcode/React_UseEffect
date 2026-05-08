@@ -1,15 +1,20 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from "react"
+
 
 
 function App() {
 
-  useEffect(() => {
-    console.log("component loaded")
-  }, [])
+  const[count,setCount] = useState(0)
+
+  useEffect(()=>{
+    console.log("Button is Clicked")
+  },[count])
 
   return (
     <>
-      <h1>Hello Student</h1>
+     <h1>Count :{count}</h1> 
+     <button onClick={()=> setCount(count+1)}>+</button>
+
     </>
   )
 }
