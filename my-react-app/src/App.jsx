@@ -1,19 +1,20 @@
-import { useEffect, useState } from "react"
+import Ex_UseEffect from "./Ex_UseEffect"
+import Ex_UseEffect_DarkMode from "./Ex_UseEffect_DarkMode"
+
 
 
 
 function App() {
 
-  const[count,setCount] = useState(0)
 
-  useEffect(()=>{
-    console.log("Button is Clicked")
-  },[count])
 
   return (
     <>
-     <h1>Count :{count}</h1> 
-     <button onClick={()=> setCount(count+1)}>+</button>
+
+    <Ex_UseEffect/>
+    <Ex_UseEffect_DarkMode/>
+
+
 
     </>
   )
